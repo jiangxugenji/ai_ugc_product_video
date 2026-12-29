@@ -30,7 +30,7 @@
 
 - `videos/example-A-pain-point.mp4` A 版痛点对比成片，参考口播完整剪辑和平滑转场。
 - `videos/example-B-auto-connect.mp4` B 版上车自动连成片，参考后座机位和本地化导航。
-- `videos/own-product/` Blake 自有产品实拍 2 条（KY-4284 亮银银边款 2IN1 银灰包装盒、KY-4183 菱角款黑色包装盒户外实拍），索引见 `videos/own-product/OWN-PRODUCT.md`；用于锁定包装文字、机身形状、边框颜色、Logo、指示灯和手持真实比例。
+- `videos/own-product/` Blake 自有产品实拍 2 条（「银翼 SilverWing」2IN1 银灰包装盒、「夜刃 NightBlade」黑色包装盒户外实拍），索引见 `videos/own-product/OWN-PRODUCT.md`；用于锁定包装文字、机身形状、边框颜色、Logo、指示灯和手持真实比例。
 - `videos/references/` 第三方 CarPlay 带货参考视频 20 条（第一批马来 UGC 优先 7 条，第二批 TikTok/Instagram/Facebook 高播放高点赞 13 条），索引和来源见 `videos/references/REFERENCES.md`；只借鉴钩子、机位、演示顺序和 CTA，不复制未确认功能，不直接剪辑转载。
 
 ## 使用规则
