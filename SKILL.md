@@ -166,6 +166,8 @@
 
 - `assets/images/screens-malaysia-navigation/` 存放 16 张马来西亚导航屏幕实拍（Waze 的 Jalan Pudu、Ipoh/Klang/KLIA 方向、Proton/Perodua 本地车型导航等，其中 2 张为车机菜单），马来市场导航镜头优先从这批选图并保留本地地名、米/公里单位和本地限速，来源见该目录 `SOURCES.md`。
 
+- `assets/images/product-refs/` 存放自有产品单角度干净参考图（已裁掉标题字和第二台产品），生成产品镜头时优先用单角度图锁定外观；「黑曜 Obsidian」正面图锁定菱角机身、圆形箭头 Logo 和底部绿灯，背面认证字样不带入正面镜头。
+
 - `assets/videos/` 存放 A 版痛点对比和 B 版上车自动连参考成片，用于核对口播完整剪辑、转场节奏和镜头顺序。
 
 - `assets/videos/own-product/` 存放 Blake 自有产品实拍（「银环 SilverRing」2IN1 银灰包装盒、「黑曜 Obsidian」黑色包装盒户外实拍各 1 条，索引见 `OWN-PRODUCT.md`），生成对应产品镜头时优先用实拍核对包装文字、机身形状、边框颜色、Logo、指示灯和手持真实比例；实拍无车内接口画面，接口位仍按中控台中央规则执行。
