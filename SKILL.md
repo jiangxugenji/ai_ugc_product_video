@@ -4,7 +4,7 @@
 
 - 先确认产品事实再写卖点，问清支持的系统、接口类型、兼容条件、价格优惠和售卖链接，事实没确认的卖点不写进视频。
 
-- skill 内不写具体产品型号名称，产品一律用酷炫代号区分：亮银银边款叫「银翼 SilverWing」、深蓝菱角款叫「夜刃 NightBlade」、按键款叫「灵犀 LinkTap」，型号只出现在具体项目的分镜和交接文件里。
+- skill 内不写具体产品型号名称，产品一律用酷炫代号区分：亮银银边款叫「银环 SilverRing」、深蓝菱角款叫「黑曜 Obsidian」、按键款叫「瞬连 SnapLink」，型号只出现在具体项目的分镜和交接文件里。
 
 - 先自查视频生成额度，额度用完就退出本轮生成队列，不反复重试，把分镜、提示词、素材和未完成镜头清单交接给仍有额度的人。
 
@@ -168,7 +168,7 @@
 
 - `assets/videos/` 存放 A 版痛点对比和 B 版上车自动连参考成片，用于核对口播完整剪辑、转场节奏和镜头顺序。
 
-- `assets/videos/own-product/` 存放 Blake 自有产品实拍（「银翼 SilverWing」2IN1 银灰包装盒、「夜刃 NightBlade」黑色包装盒户外实拍各 1 条，索引见 `OWN-PRODUCT.md`），生成对应产品镜头时优先用实拍核对包装文字、机身形状、边框颜色、Logo、指示灯和手持真实比例；实拍无车内接口画面，接口位仍按中控台中央规则执行。
+- `assets/videos/own-product/` 存放 Blake 自有产品实拍（「银环 SilverRing」2IN1 银灰包装盒、「黑曜 Obsidian」黑色包装盒户外实拍各 1 条，索引见 `OWN-PRODUCT.md`），生成对应产品镜头时优先用实拍核对包装文字、机身形状、边框颜色、Logo、指示灯和手持真实比例；实拍无车内接口画面，接口位仍按中控台中央规则执行。
 
 - `assets/videos/references/` 存放 20 条第三方 CarPlay 带货参考视频（第一批马来 UGC 优先，含 Kedai Sis Jojo 马来语 beg kuning 版和 Perodua Ativa 本地车型版；第二批为 TikTok/Instagram/Facebook 高播放高点赞视频，含 dangdeals 警告式钩子模板，播放量 1.6M–3.7M），开工前先读 `assets/videos/references/REFERENCES.md` 索引，按每条标注借鉴钩子、机位、演示顺序和 CTA；不得复制 Netflix/YouTube、投屏、多设备切换等未确认功能，带线 dongle 的连接方式不适用于直插款，参考视频不得直接剪辑转载或作为生成素材。
 
