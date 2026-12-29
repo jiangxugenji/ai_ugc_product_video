@@ -166,7 +166,7 @@
 
 - `assets/images/screens-malaysia-navigation/` 存放 16 张马来西亚导航屏幕实拍（Waze 的 Jalan Pudu、Ipoh/Klang/KLIA 方向、Proton/Perodua 本地车型导航等，其中 2 张为车机菜单），马来市场导航镜头优先从这批选图并保留本地地名、米/公里单位和本地限速，来源见该目录 `SOURCES.md`。
 
-- `assets/images/product-refs/` 存放自有产品单角度干净参考图（已裁掉标题字和第二台产品），生成产品镜头时优先用单角度图锁定外观；「黑曜 Obsidian」正面图锁定菱角机身、圆形箭头 Logo 和底部绿灯，背面认证字样不带入正面镜头。
+- `assets/images/product-refs/` 存放自有产品三视图参考图（正面/侧面/背面同比例白底），生成产品镜头时用三视图锁定外观、厚度和插头位置，不用单角度裁切图；「黑曜 Obsidian」三视图已确认，背面认证字样不带入正面镜头。
 
 - `assets/videos/` 存放 A 版痛点对比和 B 版上车自动连参考成片，用于核对口播完整剪辑、转场节奏和镜头顺序。
 
