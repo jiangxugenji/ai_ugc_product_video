@@ -39,3 +39,4 @@
 - 错误示例只用于质检对照，绝不作为生成参考图上传。
 - 新产品必须换上该产品自己的单角度干净参考图，不能拿示例产品外观代替。
 - 新的合格成片和典型错误镜头可以补充进来，并同步更新本索引。
+- `images/characters/` 人物形象模板 4 张（Blake 已确认）：`character-malay-pink-hijab.jpg` 粉色头巾马来女生亲和型、`character-chinese-long-hair.jpg` 长直发华人女生青春型、`character-malay-office-cream-hijab.jpg` 米色头巾职业通勤型、`character-indian-wavy-hair.jpg` 印度裔女生阳光型。选定人物后全片锁同一张脸、发型/头巾和服装，不同视频可换模板测人群。
