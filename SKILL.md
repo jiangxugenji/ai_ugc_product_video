@@ -166,7 +166,7 @@
 
 - `assets/images/screens-malaysia-navigation/` 存放 16 张马来西亚导航屏幕实拍（Waze 的 Jalan Pudu、Ipoh/Klang/KLIA 方向、Proton/Perodua 本地车型导航等，其中 2 张为车机菜单），马来市场导航镜头优先从这批选图并保留本地地名、米/公里单位和本地限速，来源见该目录 `SOURCES.md`。
 
-- `assets/images/product-refs/` 存放自有产品三视图参考图（正面/侧面/背面同比例白底），生成产品镜头时用三视图锁定外观、厚度和插头位置，不用单角度裁切图；「黑曜 Obsidian」三视图已确认，背面认证字样不带入正面镜头。
+- `assets/images/product-refs/` 存放自有产品三视图参考图（正面/侧面/背面同比例白底），生成产品镜头时用三视图锁定外观、厚度和插头位置，不用单角度裁切图；「黑曜 Obsidian」「银环 SilverRing」「瞬连 SnapLink」三视图均已确认，黑曜背面认证字样不带入正面镜头；银环正面/背面机身较宽，背面 USB-A 公头在下部居中；瞬连按键在顶部图标带下方，侧面散热孔竖槽，USB-A 公头在底面下部。
 
 - `assets/images/plugged-real/` 存放扁长形状适配器真人实拍插入照片，生成和质检插入镜头时对照真实插入状态；参照图只用车主/论坛/测评真人实拍，不用商家 AI 渲染图。
 
